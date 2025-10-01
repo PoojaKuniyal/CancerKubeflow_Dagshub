@@ -1,0 +1,5 @@
+venv/
+logs/
+mlruns/
+Cancer_Kubeflow.egg-info/
+artifacts/
