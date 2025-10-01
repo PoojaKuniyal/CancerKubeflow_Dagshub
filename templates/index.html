@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Colorectal Cancer Prediction</title>
+    <link rel="stylesheet" href="static/styles.css">
+</head>
+<body>
+    <div class="container">
+        <h2>Colorectal Cancer Prediction</h2>
+        <form action="/predict" method="post">
+
+            <!-- Treatment Type -->
+            <label for="Treatment_Type">Treatment Type:</label>
+            <select id="Treatment_Type" name="Treatment_Type" required>
+                <option value="">-- Select Treatment --</option>
+                <option value="Surgery">Surgery</option>
+                <option value="Chemotherapy">Chemotherapy</option>
+                <option value="Combination">Combination</option>
+                <option value="Radiotherapy">Radiotherapy</option>
+            </select>
+
+            <!-- Survival -->
+            <label for="Survival_5_years">Survival (5 years):</label>
+            <select id="Survival_5_years" name="Survival_5_years" required>
+                <option value="">-- Select Option --</option>
+                <option value="Yes">Yes</option>
+                <option value="No">No</option>
+            </select>
+
+            <!-- Alcohol Consumption -->
+            <label for="Alcohol_Consumption">Alcohol Consumption:</label>
+            <select id="Alcohol_Consumption" name="Alcohol_Consumption" required>
+                <option value="">-- Select Option --</option>
+                <option value="Yes">Yes</option>
+                <option value="No">No</option>
+            </select>
+
+            <!-- Physical Activity -->
+            <label for="Physical_Activity">Physical Activity:</label>
+            <select id="Physical_Activity" name="Physical_Activity" required>
+                <option value="">-- Select Level --</option>
+                <option value="Low">Low</option>
+                <option value="Moderate">Moderate</option>
+                <option value="High">High</option>
+            </select>
+
+            <!-- Urban or Rural -->
+            <label for="Urban_or_Rural">Urban or Rural:</label>
+            <select id="Urban_or_Rural" name="Urban_or_Rural" required>
+                <option value="">-- Select Option --</option>
+                <option value="Urban">Urban</option>
+                <option value="Rural">Rural</option>
+            </select>
+
+            <!-- Diabetes -->
+            <label for="Diabetes">Diabetes:</label>
+            <select id="Diabetes" name="Diabetes" required>
+                <option value="">-- Select Option --</option>
+                <option value="Yes">Yes</option>
+                <option value="No">No</option>
+            </select>
+
+            <!-- Tumor Size -->
+            <label for="Tumor_Size_mm">Tumor Size (mm):</label>
+            <input type="number" step="0.01" id="Tumor_Size_mm" name="Tumor_Size_mm" required>
+
+            <!-- Incidence Rate -->
+            <label for="Incidence_Rate_per_100K">Incidence Rate per 100K:</label>
+            <input type="number" step="0.01" id="Incidence_Rate_per_100K" name="Incidence_Rate_per_100K" required>
+
+            <!-- Healthcare Costs -->
+            <label for="Healthcare_Costs">Healthcare Costs:</label>
+            <input type="number" step="0.01" id="Healthcare_Costs" name="Healthcare_Costs" required>
+
+            <button type="submit">Predict</button>
+        </form>
+
+        {% if prediction is not none %}
+            <h3>Prediction : {{ prediction }}</h3>
+        {% endif %}
+    </div>
+</body>
+</html>

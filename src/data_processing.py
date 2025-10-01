@@ -130,6 +130,14 @@ class DataProcessing:
 
             joblib.dump(self.scaler, os.path.join(self.output_path,"scaler.pkl"))
 
+            # save only encoders for selected features inorder to use them during inference
+            for col in self.selected_features:
+                if col in self.label_encoders:
+                  joblib.dump(
+                      self.label_encoders[col],
+                      os.path.join(self.output_path, f"{col}_label_encoder.pkl")
+                  )  
+
             logger.info("All the saving done...")
 
         except Exception as e:
