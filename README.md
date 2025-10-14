@@ -1,10 +1,10 @@
-# 🧬 Colorectal Cancer Patient Survival Prediction using MLflow, DagsHub, Docker & Flask 
-(configured kubeflow, Minikube-based Kubernetes clusters)
+# 🧬 Colorectal Cancer Patient Survival Prediction using MLflow, DagsHub, Docker Flask & Kubeflow pipeline 
+(configured kubeflow, Minikube-based Kubernetes clusters for future deployment)
 
 An **end-to-end ML + MLOps project** that predicts whether a colorectal cancer patient would survive post-diagnosis based on clinical and lifestyle factors.
 The project combines **Machine Learning modeling** with modern **MLOps practices** like experiment tracking, containerization, and pipeline design using tools such as **MLflow**, **DagsHub**, **Docker**, and **Flask**.
 
-#### 🎥 **Project Walkthrough:** [Watch on Vimeo](https://vimeo.com/1123597991)
+#### 🎥 **Project Walkthrough:** [😊](https://vimeo.com/1123597991)
 
 ## 🎯 Project Overview
 
@@ -73,7 +73,7 @@ A **Flask web application** was developed to serve the trained model.
 * **Hyperparameter Tuning:** RandomizedSearchCV
 * **Evaluation Metrics:** ROC-AUC ≈ 0.4971, Accuracy: 0.59, Precision: 0.55
 
-Due to the dataset’s synthetic nature and class imbalance, model performance was modest.
+Due to the synthetic nature of the dataset and the class imbalance (which was not improved even by using the SMOTE technique), the model's performance was modest.
 However, the primary goal was to **demonstrate an MLOps-integrated ML pipeline**, not just model optimization.
 
 ---
