@@ -4,7 +4,7 @@
 An **end-to-end ML + MLOps project** that predicts whether a colorectal cancer patient would survive post-diagnosis based on clinical and lifestyle factors.
 The project combines **Machine Learning modeling** with modern **MLOps practices** like experiment tracking, containerization, and pipeline design using tools such as **MLflow**, **DagsHub**, **Docker**, and **Flask**.
 
-#### 🎥 **Project Walkthrough:** [😊](https://vimeo.com/1123597991)
+#### 🎥 **Project Walkthrough:** [Demo😊](https://vimeo.com/1123597991)
 
 ## 🎯 Project Overview
 
